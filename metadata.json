@@ -1,0 +1,6 @@
+{
+  "name": "LocalBiz Poster Copywriter",
+  "description": "An AI-powered promotional poster copy generator and visual layout designer for small businesses. Analyzes raw service lists to craft optimizedheadlines, service cards, CTAs, and ready-to-use JSON outputs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
